@@ -1,0 +1,106 @@
+/* Reset dasar untuk menyamakan tampilan di semua browser */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #74b9ff, #a29bfe);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Wadah utama aplikasi */
+.todo-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 450px;
+}
+
+h2 {
+    color: #2d3436;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Bagian Input dan Tombol Tambah */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#todo-input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #dfe6e9;
+    border-radius: 6px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#todo-input:focus {
+    border-color: #74b9ff;
+}
+
+#add-btn {
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+#add-btn:hover {
+    background-color: #00cec9;
+}
+
+/* Mengatur daftar tugas yang muncul */
+ul {
+    list-style: none;
+}
+
+li {
+    background: #f5f6fa;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid #0984e3;
+    animation: fadeIn 0.3s ease;
+}
+
+/* Tombol hapus (silang merah) di setiap tugas */
+.delete-btn {
+    background: #ff7675;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.delete-btn:hover {
+    background: #d63031;
+}
+
+/* Efek animasi halus saat tugas baru muncul */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
